@@ -1,5 +1,3 @@
-Welcome to the zat.am wiki!
-
 # Project Tankanam  
 ###  A game of competitive typing.
 
